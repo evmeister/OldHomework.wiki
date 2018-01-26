@@ -1,0 +1,3 @@
+Welcome to the OldHomework wiki!
+
+This personal project is meant to be a repository for everything I learned while getting my bachelors in Computer Science and Engineering. Currently it is organized by class, but the end goal is to have it organized by concept and be able to pull demos easily. In the end it will be a tool of convenience; if I need an example of a Stack from an early class, I can open the "Stack" folder and review the demo code; likewise if I want to revive my AI class project. 
